@@ -1,10 +1,10 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: Created secret.txt and shared.txt using Bash and configured their Linux permissions.
 
-What it printed: ...
+What it printed: secret.txt = 600 and shared.txt = 644. Tested 777 permissions on a separate test file.
 
-What I learned: ...
+What I learned: ls -l displays permissions, chmod changes permissions, and chown changes ownership. 777 is dangerous because everyone can read, write and execute the file.
 
 ![output](output_day1.png)
 
